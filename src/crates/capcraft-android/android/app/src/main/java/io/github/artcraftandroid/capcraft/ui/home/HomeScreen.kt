@@ -1042,7 +1042,7 @@ private fun MeTab(onLicences: () -> Unit, onAbout: () -> Unit, onCleared: (Strin
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState())) {
             SettingRow("Clear cache", cache?.let(::size) ?: "") { clearing = true }
             SettingRow("Licences", null, onLicences)
-            SettingRow("About CapCraft", null, onAbout)
+            SettingRow("About Veltrix", null, onAbout)
             SettingRow("Version", version, null)
         }
     }
@@ -1101,16 +1101,17 @@ private const val SOURCE_URL = "https://github.com/artcraft-android/capcraft-and
 private fun AboutScreen(onBack: () -> Unit) {
     val context = LocalContext.current
     val version = remember { appVersion(context) }
-    Page("About CapCraft", onBack) {
+    Page("About Veltrix", onBack) {
         Column(Modifier.fillMaxWidth().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Spacer(Modifier.height(24.dp))
-            Text("CapCraft", style = ink(26f, FontWeight.Bold))
+            Text("Veltrix", style = ink(26f, FontWeight.Bold))
             Spacer(Modifier.height(6.dp))
             Text("Version $version", style = ink(13f, color = Home.Muted))
             Spacer(Modifier.height(28.dp))
             Text(
-                "A free video editor that keeps your work on your phone. Built on Concat's engine; free " +
-                    "software under the GNU Affero General Public License, version 3 or later.",
+                "A free video editor that keeps your work on your phone. Forked from CapCraft for Android " +
+                    "(ArtCraft Team and CapCraft contributors) and built on Concat's engine (jub0t and Concat contributors); " +
+                    "free software under the GNU Affero General Public License, version 3 or later.",
                 style = ink(13f, color = Home.Muted).copy(textAlign = androidx.compose.ui.text.style.TextAlign.Center),
             )
             Spacer(Modifier.height(16.dp))
@@ -1120,7 +1121,7 @@ private fun AboutScreen(onBack: () -> Unit) {
             )
             Spacer(Modifier.height(28.dp))
             // the source, as the licence asks of every copy handed on
-            Text("Source code", style = ink(13f, color = Home.Muted))
+            Text("Forked from CapCraft for Android", style = ink(13f, color = Home.Muted))
             Spacer(Modifier.height(4.dp))
             Text(
                 SOURCE_URL.removePrefix("https://"),
@@ -1162,7 +1163,7 @@ private fun clearCaches(context: android.content.Context): Long {
 private fun LicencesScreen(onBack: () -> Unit) {
     val context = LocalContext.current
     val files = listOf(
-        "NOTICE.md" to "CapCraft",
+        "NOTICE.md" to "Veltrix",
         "LICENSE.txt" to "GNU Affero General Public License",
         "THIRD_PARTY_NOTICES.md" to "Engine third-party notices",
         "LICENSE-lucide.txt" to "Lucide icons",

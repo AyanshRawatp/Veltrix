@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/images/capcraft-512.png" alt="CapCraft's app icon" width="128">
+  <img src="docs/images/capcraft-512.png" alt="Veltrix's app icon" width="128">
 </p>
 
-<h1 align="center">CapCraft for Android</h1>
+<h1 align="center">Veltrix</h1>
 
 <p align="center">
-  <b>CapCraft-android is an open-source reimplementation of the CapCut android app.</b><br>
-  Many credits to the original maintainers, <a href="https://github.com/jub0t">jub0t</a> and the Concat contributors.
+  <b>Veltrix is an open-source Android video editor forked from <a href="https://github.com/artcraft-android/capcraft-android">CapCraft for Android</a>.</b><br>
+  Credits to <a href="https://github.com/artcraft-android/capcraft-android">ArtCraft Team and the CapCraft contributors</a>, and to the original engine maintainers, <a href="https://github.com/jub0t">jub0t</a> and the <a href="https://github.com/jub0t/concat">Concat</a> contributors.
 </p>
 
 <p align="center">
@@ -121,7 +121,7 @@
 
 ## Planned features
 
-CapCraft for Android is in beta.
+Veltrix is in beta.
 
 | Area | Status |
 |---|---|
@@ -138,7 +138,7 @@ CapCraft for Android is in beta.
 | Aspect ratios, backgrounds, cover, AutoCut, collage | ✅ |
 | Export at 480p to 4K, 24 to 60 fps, GIF and photo, saved to the gallery and shared | ✅ |
 | A music library, downloadable effects and templates | ⬜ |
-| Generative AI, cloud storage, accounts | 🚫 CapCraft is a local app |
+| Generative AI, cloud storage, accounts | 🚫 Veltrix is a local app |
 
 <sub>✅ works today · 🚧 in progress · ⬜ not started · 🚫 not planned</sub>
 
@@ -179,7 +179,7 @@ Build time dependencies:
 
 ## License
 
-[AGPL-3.0-or-later](LICENSE), CapCraft for Android is not affiliated with, endorsed by or connected to ByteDance or CapCut.
+[AGPL-3.0-or-later](LICENSE), Veltrix is forked from [CapCraft for Android](https://github.com/artcraft-android/capcraft-android) (ArtCraft Team and CapCraft contributors) and built on [Concat](https://github.com/jub0t/concat) (jub0t and Concat contributors). Veltrix is not affiliated with, endorsed by or connected to ByteDance or CapCut.
 
 <br>
 

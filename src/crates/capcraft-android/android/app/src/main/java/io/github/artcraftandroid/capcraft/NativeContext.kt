@@ -12,7 +12,9 @@ object NativeContext {
     private external fun init(context: Context)
 
     fun start(context: Context) {
-        System.loadLibrary("capcraft_android")
-        init(context.applicationContext)
+        runCatching {
+            System.loadLibrary("capcraft_android")
+            init(context.applicationContext)
+        }
     }
 }
